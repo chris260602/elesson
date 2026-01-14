@@ -1,0 +1,1 @@
+This is a vue application. please convert this into a modern nextjs components and pages using shadcn and tailwind. for the store, just convert and place them into a zustand store. combine the stores if you think they make sense. ask me any questions to make this convertion runs well.
